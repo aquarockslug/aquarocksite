@@ -425,6 +425,7 @@ html {
 .btn:hover {
 	transform: translate(-2px, -2px);
 	box-shadow: 6px 6px 0 var(--shadow-color);
+	color: #fff;
 }
 
 .btn:active {
@@ -434,6 +435,7 @@ html {
 
 .btn-play {
 	background-color: var(--btn-play);
+	color: #fff;
 }
 
 .btn-close {
