@@ -1,3 +1,9 @@
+// The Xanado multiplayer server runs on its own port next to this site
+// (see the "xanado" target in the server Makefile). Same host + different
+// port is still same-site for cookies, so Xanado login sessions work
+// inside the arcade iframe.
+const xanadoServer = `${window.location.protocol}//${window.location.hostname}:9093`;
+
 export const games = [
 	{
 		name: "Star Checkers",
@@ -115,6 +121,14 @@ export const games = [
 		img: "games/horse-plinko/screenshot.png",
 		tags: ["JS"],
 		description: "Plinko but with horses",
+	},
+	{
+		name: "Xanado",
+		url: `${xanadoServer}/dist/client_games.html`,
+		img: "games/xanado/screenshot.png",
+		tags: ["board", "puzzle", "touch", "JS"],
+		description:
+			"Multiplayer SCRABBLE-style word grid game. Host games for friends and family, add computer robots, and play against the clock. Register or sign in on the game server to start playing.",
 	},
 ];
 export const getRandomGame = () => games[Math.floor(Math.random() * games.length)];
