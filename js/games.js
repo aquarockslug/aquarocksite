@@ -123,12 +123,19 @@ export const games = [
 		description: "Plinko but with horses",
 	},
 	{
-		name: "Xanado",
+		name: "Krillion Souls",
+		url: "games/souls-krillion/dist/index.html",
+		img: "games/souls-krillion/screenshot.png",
+		tags: ["puzzle", "JS"],
+		description:
+			"Type an answer to each prompt. The less obvious the answer, the higher the score.",
+	},
+	{
+		name: "Scrabble",
 		url: `${xanadoServer}/dist/client_games.html`,
 		img: "games/xanado/screenshot.png",
 		tags: ["board", "puzzle", "touch", "JS"],
-		description:
-			"Multiplayer SCRABBLE-style word grid game. Host games for friends and family, add computer robots, and play against the clock. Register or sign in on the game server to start playing.",
+		description: "",
 	},
 ];
 export const getRandomGame = () => games[Math.floor(Math.random() * games.length)];
